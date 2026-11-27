@@ -99,10 +99,6 @@ oklch-color-design/
 - 模型预测只用于缩小候选范围，最终方案仍需放入真实布局和面积关系中检查。
 - 未实际执行计算时，不生成虚构的色差、误差、偏好评分或对比度结果。
 
-## 参考资料
-
-方法整理自《色彩、算法与美学》系列图片。公式、实验数值及适用边界见 [references/methods.md](references/methods.md)。
-
 ## 许可证
 
 本项目基于 [MIT License](LICENSE) 开源。
